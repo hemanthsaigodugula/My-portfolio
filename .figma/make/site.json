@@ -1,0 +1,10 @@
+{
+  "description": "Explore cybersecurity professional Hemanth Sai Godugula’s skills, projects, certifications, and profiles, and connect for opportunities or collaboration.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
